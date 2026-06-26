@@ -1,0 +1,18 @@
+# Summary
+
+- [How I use jj](./README.md)
+- [Why jj clicked for me](./mental-model.md)
+  - [How jj refers to changes](./revset-basics.md)
+- [How I stack PRs](./practical-stacked-example.md)
+- [My small jj config](./config-and-aliases.md)
+  - [Setting up identities and SSH](./identity-and-ssh.md)
+- [Keeping PRs moving](./after-prs-are-open.md)
+- [Common things I do](./common-things.md)
+  - [Undo is why I experiment](./undo.md)
+  - [WIP and private commits](./wip-private-commits.md)
+  - [Promoting a WIP commit](./promoting-wip-commits.md)
+  - [How I clean up commits](./squash-and-absorb.md)
+  - [Working ahead with merge points](./megamerges.md)
+  - [Keeping tracked files local](./local-only-tracked-files.md)
+  - [Letting agents help with conflicts](./conflict-resolution.md)
+  - [Reviewing teammate work locally](./reviewing-teammate-work.md)
